@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "model": "AX4581",
+    "brand": "Acer",
+    "ram": "4GB",
+    "hardDisk": "500GB",
+    "rating": "3",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt01.jpeg"
+  },
+  {
+    "id": 2,
+    "model": "HB2881",
+    "brand": "HP",
+    "ram": "4GB",
+    "hardDisk": "250GB",
+    "rating": "4",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt02.jpeg"
+  },
+  {
+    "id": 3,
+    "model": "DM811",
+    "brand": "Dell",
+    "ram": "4GB",
+    "hardDisk": "1TB",
+    "rating": "3",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt03.jpeg"
+  },
+  {
+    "id": 4,
+    "model": "AP629",
+    "brand": "Acer",
+    "ram": "6GB",
+    "hardDisk": "1TB",
+    "rating": "2",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt04.jpeg"
+  },
+  {
+    "id": 5,
+    "model": "AT820",
+    "brand": "Acer",
+    "ram": "8GB",
+    "hardDisk": "1TB",
+    "rating": "4",
+    "processor": "i5",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt01.jpeg"
+  },
+  {
+    "id": 6,
+    "model": "HK008",
+    "brand": "HP",
+    "ram": "6GB",
+    "hardDisk": "250GB",
+    "rating": "3",
+    "processor": "i5",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt02.jpeg"
+  },
+  {
+    "id": 7,
+    "model": "MAir11",
+    "brand": "Apple",
+    "ram": "4GB",
+    "hardDisk": "128GB",
+    "rating": "4",
+    "processor": "i5",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt03.jpeg"
+  },
+  {
+    "id": 8,
+    "model": "MPro24X",
+    "brand": "Apple",
+    "ram": "8GB",
+    "hardDisk": "256GB",
+    "rating": "4",
+    "processor": "i7",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt04.jpeg"
+  },
+  {
+    "id": 9,
+    "model": "DL390",
+    "brand": "Dell",
+    "ram": "6GB",
+    "hardDisk": "500GB",
+    "rating": "3",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt01.jpeg"
+  },
+  {
+    "id": 10,
+    "model": "AM954",
+    "brand": "Acer",
+    "ram": "8GB",
+    "hardDisk": "1TB",
+    "rating": "3",
+    "processor": "i7",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt02.jpeg"
+  },
+  {
+    "id": 11,
+    "model": "AB234",
+    "brand": "Acer",
+    "ram": "4GB",
+    "hardDisk": "250GB",
+    "rating": "2",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt03.jpeg"
+  },
+  {
+    "id": 12,
+    "model": "HC874",
+    "brand": "HP",
+    "ram": "8GB",
+    "hardDisk": "1TB",
+    "rating": "1",
+    "processor": "i7",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt04.jpeg"
+  },
+  {
+    "id": 13,
+    "model": "AN2015M",
+    "brand": "Acer",
+    "ram": "8GB",
+    "hardDisk": "1TB",
+    "rating": "4",
+    "processor": "i5",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt01.jpeg"
+  },
+  {
+    "id": 14,
+    "model": "AB235P",
+    "brand": "Acer",
+    "ram": "4GB",
+    "hardDisk": "500GB",
+    "rating": "3",
+    "processor": "i5",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt02.jpeg"
+  },
+  {
+    "id": 15,
+    "model": "HV5612",
+    "brand": "HP",
+    "ram": "8GB",
+    "hardDisk": "1TB",
+    "rating": "5",
+    "processor": "i7",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt03.jpeg"
+  },
+  {
+    "id": 16,
+    "model": "HJ9803",
+    "brand": "HP",
+    "ram": "6GB",
+    "hardDisk": "500GB",
+    "rating": "4",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt04.jpeg"
+  },
+  {
+    "id": 17,
+    "model": "DL420",
+    "brand": "Dell",
+    "ram": "8GB",
+    "hardDisk": "1TB",
+    "rating": "4",
+    "processor": "i5",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt01.jpeg"
+  },
+  {
+    "id": 18,
+    "model": "AP300",
+    "brand": "Acer",
+    "ram": "6GB",
+    "hardDisk": "500GB",
+    "rating": "2",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt02.jpeg"
+  },
+  {
+    "id": 19,
+    "model": "MB102",
+    "brand": "Apple",
+    "ram": "8GB",
+    "hardDisk": "256GB",
+    "rating": "5",
+    "processor": "i7",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt03.jpeg"
+  },
+  {
+    "id": 20,
+    "model": "HPX500",
+    "brand": "HP",
+    "ram": "4GB",
+    "hardDisk": "250GB",
+    "rating": "3",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt04.jpeg"
+  },
+  {
+    "id": 21,
+    "model": "ACR800",
+    "brand": "Acer",
+    "ram": "8GB",
+    "hardDisk": "1TB",
+    "rating": "4",
+    "processor": "i5",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt01.jpeg"
+  },
+  {
+    "id": 22,
+    "model": "DL450",
+    "brand": "Dell",
+    "ram": "4GB",
+    "hardDisk": "500GB",
+    "rating": "3",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt02.jpeg"
+  },
+  {
+    "id": 23,
+    "model": "MAC900",
+    "brand": "Apple",
+    "ram": "8GB",
+    "hardDisk": "512GB",
+    "rating": "5",
+    "processor": "i7",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt03.jpeg"
+  },
+  {
+    "id": 24,
+    "model": "HPX700",
+    "brand": "HP",
+    "ram": "6GB",
+    "hardDisk": "500GB",
+    "rating": "4",
+    "processor": "i5",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt04.jpeg"
+  },
+  {
+    "id": 25,
+    "model": "ACR950",
+    "brand": "Acer",
+    "ram": "4GB",
+    "hardDisk": "250GB",
+    "rating": "2",
+    "processor": "i3",
+    "image": "https://github.com/edufectcode/resources/raw/main/images/laptops1/lt01.jpeg"
+  }
+]
