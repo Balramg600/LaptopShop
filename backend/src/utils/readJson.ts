@@ -17,3 +17,11 @@ export const readJsonFile=async<T>(relativeFilePath:string):Promise<T>=>{
         throw new Error(`Error reading JSON file: ${error.message}`);
     }
 }
+
+
+export const writeJsonFile = async <T>(relativeFilePath: string, data: T): Promise<void> => {
+    const filePath = path.join(process.cwd(), relativeFilePath);
+    const jsonString = JSON.stringify(data, null, 2);
+
+    await fs.promises.writeFile(filePath, jsonString, { encoding: 'utf-8' });
+};

@@ -1,5 +1,5 @@
 import express from "express";
-import { getProducts, getProductById } from "../controllers/productsController";
+import { getProducts, getProductById, getAllOptions } from "../controllers/productsController";
 
 const router = express.Router();
 
@@ -7,7 +7,8 @@ const router = express.Router();
 
 
 
-router.get("/", getProducts);
-router.get("/:id", getProductById);
+router.get("/products/:page", getProducts);
+router.get("/product/:id", getProductById);
+router.get("/options", getAllOptions);
 
 export default router;

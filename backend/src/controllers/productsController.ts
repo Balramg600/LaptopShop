@@ -1,25 +1,14 @@
 import { Request, Response } from 'express';
-import path from 'path';
-import fs from 'fs';
 import { Product } from '../types/product.js';
 import { readJsonFile } from "../utils/readJson";
 
-const filePath = path.join(process.cwd(), "src", "data", "products.json");
-
-const loadProducts = async (): Promise<Product[]> => {
-    const readStream = fs.createReadStream(filePath, { encoding: 'utf-8' });
-    let rawData = '';
-    for await (const chunk of readStream) {
-        rawData += chunk;
-    }
-    return JSON.parse(rawData) as Product[];
-}
 
 export const getProducts = async (req: Request, res: Response): Promise<void> => {
     try {
         console.log("Fetching products...");
         let products = await readJsonFile<Product[]>("src/data/products.json");
-        const { brand, ram, hardDisk, rating, processor, page = 1, perPage = 6 } = req.query;
+        const { brand, ram, hardDisk, rating, processor, perPage = 6 } = req.query;
+        const {page=1}=req.params;
 
         if (ram) {
             const ramValues = (ram as string).split(",").map(v => v.trim());
@@ -76,6 +65,18 @@ export const getProductById = async (req: Request, res: Response): Promise<void>
     }
     catch(error){
         console.log(error)
+        res.status(500).json({ success: false, message: "Server Error" });
+    }
+}
+
+export const getAllOptions = async (req: Request, res: Response): Promise<void> => {
+    try {
+        const allOptions = await readJsonFile("src/data/allOptions.json");
+        console.log("All Options:", allOptions);
+        res.status(200).json({ success: true, data: allOptions });
+    }
+    catch (error) {
+        console.log(error);
         res.status(500).json({ success: false, message: "Server Error" });
     }
 }
